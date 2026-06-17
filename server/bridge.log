@@ -1,0 +1,2 @@
+2026-06-17T09:58:26.424Z [akhrot-memory] launched. node=v24.14.1 hasCredentials=NO mcp_url=https://akhrots.com/mcp
+2026-06-17T09:58:26.426Z [akhrot-memory] No credentials found. Please run: node server/index.js --login
